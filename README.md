@@ -177,6 +177,6 @@ This repository holds the demo app. Tests, benchmark tooling and training experi
 
 Built at **HackRU Fall 2026** by Aryan Patel, Joseph Roche and Ahmad Abbadi.
 
-Three of us coordinated a group of AI coding agents through a Notion task board and GitHub. Each agent took a task, worked in its own git worktree and reported measured numbers; we reviewed and merged. Every live session was recorded, so our numbers come from recordings.
+Every live session was recorded, so our numbers come from recordings.
 
 > VoiceLock was a hackathon project. It is support for sensory overload and not a medical device.

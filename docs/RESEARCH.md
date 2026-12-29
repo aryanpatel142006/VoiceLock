@@ -63,7 +63,6 @@ That is how much closer the output $\hat s$ is to the clean voice $s$ than the r
 - A model can score well on clean mixtures and still fail on a different microphone in a noisy room. We learned to test on the hardware we'd demo on.
 - Denoising before separation fixed problems that no amount of tuning afterwards could.
 - The features that matter most (one press to make it stop, a calm voice, captions instead of sound) came from asking what someone overwhelmed actually needs.
-- Coordinating many AI coding agents needs clear tasks, isolated workspaces and honest reports.
 
 ## What's next
 

@@ -1,6 +1,6 @@
-# AFW static vs stage-2 held-out evaluation (T-398, Muse B)
+# AFW static vs stage-2 held-out evaluation (T-398, implementer)
 
-Status: **PROVISIONAL, no result yet.** The job is queued and has not run. Nothing here is reviewed. Codex B must review independently before anything merges.
+Status: **PROVISIONAL, no result yet.** The job is queued and has not run. Nothing here is reviewed. a reviewer must review independently before anything merges.
 
 ## Submission (as relayed by the orchestrator, not re-verified from this host)
 - sbatch ID: **450747**, job name `T-398-afw-heldout`, state PENDING at 19:43 EDT.

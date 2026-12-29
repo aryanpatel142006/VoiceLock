@@ -1,4 +1,4 @@
-# Pick head on separated streams: frozen ECAPA cosine vs ridge/LDA, small MLP and bounded personal adaptation (T-437, Muse C)
+# Pick head on separated streams: frozen ECAPA cosine vs ridge/LDA, small MLP and bounded personal adaptation (T-437, implementer)
 
 Status: **HYPOTHESIS. Nothing below has run.** No numbers in this card come from a head. Every number cited is a
 prior measurement with its source. No product default changes; nothing here is wired into `hearing/`.
@@ -157,7 +157,7 @@ cd ~/tmp/T-374 && srun --jobid=435775 --overlap ~/hearing-remote/.venv/bin/pytho
 sha256sum ~/tmp/T-374b/run_fixed/best.pt > ~/jobs/T-437/ckpt.sha256
 ```
 
-New code for Muse B / Codex to write (interface fixed here; neither file exists yet):
+New code to write (interface fixed here; neither file exists yet):
 
 ```bash
 # D1: research/T-437/dump_pick_features.py  (imports scene/separate/Ecapa/load from experiments/gpu/T-374)
@@ -189,12 +189,12 @@ uptime; swarm-lock --exclusive -- .venv/bin/python research/T-437/fit_heads.py -
 Both new scripts need an offline test with synthetic embeddings (no weights, < 2 s) before anything is queued
 (KB section 4: no untested scripts on Slurm).
 
-## 10. Handoff package (Muse B executes, Codex reviews)
+## 10. Handoff package (implement, then review)
 
-1. Muse B: write `dump_pick_features.py` and `fit_heads.py` to the interface above, plus offline tests; Codex reviews the code before any iLab run.
+1. implementer: write `dump_pick_features.py` and `fit_heads.py` to the interface above, plus offline tests; a reviewer checks the code before any iLab run.
 2. Run D0 and compare with `docs/T-387_fixed_wide_sir.md` (fixed2/ecapa aryan:joseph holdout-sir0-cafe 14.5 %, 69 windows). A mismatch > 1 window means the scene or checkpoint differs: stop and report.
 3. Run D1, check `run.json` (7 assertions true, non-empty hashes), then F1 → S2 → F2/F3 → T, in order, inside the 45 GPU-min cap.
-4. Commit results to a run branch in the research repo (`research/run-T437-<jobid>`), with this card's status changed to `measured` and the numbers filled; Codex B reviews hashes and conditions before KB admission.
+4. Commit results to a run branch in the research repo (`research/run-T437-<jobid>`), with this card's status changed to `measured` and the numbers filled; a reviewer reviews hashes and conditions before KB admission.
 5. Whatever the outcome, the KB gets one record. A negative closes this line (section 8).
 
 ## 11. Missing data and unknowns (named)
@@ -211,10 +211,10 @@ Both new scripts need an offline test with synthetic embeddings (no weights, < 2
 
 ## 12. KB record (for Muse to index)
 
-`claim_id=KB-437; author=(laptop-a, T-437, Muse C role); run/source_id=none (hypothesis);
+`claim_id=KB-437; author=(laptop-a, T-437); run/source_id=none (hypothesis);
 source_locator=research/T-437-pick-head-on-separated-streams.md; artifact_sha256=unknown_reason: not run;
 code=experiments/gpu/T-374/eval_sep.py (main 9a86d0fd) + research/T-437/* (not written); model=MossFormer2_SS_16K T-387 fixed2 (hash unknown) + spkrec-ecapa-voxceleb;
 data/split=section 5; seed=0,1,2; host/device=iLab A100 (planned); measurement_stage=none; real/synthetic=planned real;
 metrics=wrong-speaker %, gap closed, SI-SDRi, leak dB, p95 head ms; integrity_status=not_applicable;
 condition_scoped_efficacy=untested; contradicts=none; related=KB-341, KB-357, T-307, T-291, T-407;
-verdict=hypothesis; next_task=Muse B section 10; adoption_scope=none`
+verdict=hypothesis; next_task=implementer section 10; adoption_scope=none`
