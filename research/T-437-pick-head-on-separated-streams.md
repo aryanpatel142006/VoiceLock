@@ -211,7 +211,7 @@ Both new scripts need an offline test with synthetic embeddings (no weights, < 2
 
 ## 12. KB record (for Muse to index)
 
-`claim_id=KB-437; author=Claude (laptop-a, T-437, Muse C role); run/source_id=none (hypothesis);
+`claim_id=KB-437; author=(laptop-a, T-437, Muse C role); run/source_id=none (hypothesis);
 source_locator=research/T-437-pick-head-on-separated-streams.md; artifact_sha256=unknown_reason: not run;
 code=experiments/gpu/T-374/eval_sep.py (main 9a86d0fd) + research/T-437/* (not written); model=MossFormer2_SS_16K T-387 fixed2 (hash unknown) + spkrec-ecapa-voxceleb;
 data/split=section 5; seed=0,1,2; host/device=iLab A100 (planned); measurement_stage=none; real/synthetic=planned real;

@@ -146,7 +146,6 @@ Model weights download on first use and are not in this repository. Neither are 
 | **Audio models** | DeepFilterNet3 (denoise), MossFormer2 (separation, fine-tuned on Rutgers iLab A100 GPUs), ECAPA speaker embeddings, Silero VAD |
 | **Talk to Me** | Gemini (schema-constrained JSON), ElevenLabs text-to-speech and speech-to-text |
 | **Demo hardware** | A MacBook, an iPhone cabled to it as the mic, AirPods Pro, a presenter remote |
-| **How we worked** | Claude Code, Codex and Gemini agents coordinated through a Notion board and GitHub |
 
 ## Project structure
 

@@ -16,7 +16,7 @@ B = docs/BENCHMARKS.md, D = docs/DEMO.md, R = docs/REHEARSAL.md, PLC = docs/rese
 7. Engine-only: 13 ms algorithm + 0.7 ms p95 compute per 10 ms chunk (RTF 0.06), noise-only denoiser, M4 Pro | B:160 (bench --full) | "The noise filter itself adds 13 ms. This excludes Bluetooth and the Focus delay." Tag it "engine-side".
 8. Stand-in clip (GRID male/female, replay, target locked from the manifest, Mac): separation +8.3 to +8.5 dB SI-SDRi, other talker 18.1-18.8 dB down, locked to Isolated in 5.5-5.9 s | B:1325 (T-135 runs regress-20261008-203649 and -204144), B:161 | "On a test clip with two different voices, separation was +8.3 dB with the other voice 18 dB down." Never say this is our voices.
 9. Captions: word error 71-83% (3 runs 83/71/82) on a GRID stand-in clip with a competing talker, no caption prompt, Mac | docs/decisions/T-139.md (batch B), B:1129 | "Our live captions are rough: 71-83% word error on a hard test clip." Disclosure only. Captions are whatever Whisper heard.
-10. Each session is recorded (in.wav, out.wav, events.jsonl) | CLAUDE.md, D | "Every run is logged, so numbers come from recordings, not memory." Use only if true on stage.
+10. Each session is recorded (in.wav, out.wav, events.jsonl) | D | "Every run is logged, so numbers come from recordings, not memory." Use only if true on stage.
 
 ## 1b. OFFLINE RESULTS (measured, but not live; background or Q&A only, always with the word "offline")
 None of these changed the demo. None is what the judge hears. Section 1 is unchanged: nothing here was measured live.
